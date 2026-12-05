@@ -49,7 +49,8 @@ collections/
 ├── discover/                # 🔭 Discover: trending, latest
 ├── streaming/               # 🎬 Streaming: netflix, disney-plus, ...
 ├── genres/                  # 🎭 Genres: crime, drama, thriller, ...
-└── seasonal/                # 🎄 Seasonal: christmas, valentines, halloween
+├── seasonal/                # 🎄 Seasonal: christmas, valentines, halloween
+└── sport/                   # 🏆 Sport: football leagues, basketball, ...
     └── <group>/
         ├── cover/           # cover images (.jpg / .png)
         ├── focused/         # focus GIFs (.gif)
